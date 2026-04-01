@@ -21,14 +21,14 @@ export const example = [
     tech: 'React.js, JavaScript (ES6+)',
     image: eletro,
     github: 'https://github.com/SUJI-26/Spark-Electronics.git',
-    live: '#'
+    live: 'https://spark-electronics.vercel.app/'
   },
   {
     title: 'Forever',
     tech: 'React.js, JavaScript (ES6+)',
     image: forever,
     github: 'https://github.com/SUJI-26/Forever-Clothing-project.git',
-    live: '#'
+    live: 'https://forever-clothing-project.vercel.app/'
 
   },
   {
