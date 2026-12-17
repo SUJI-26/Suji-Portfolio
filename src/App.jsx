@@ -86,7 +86,7 @@ function App() {
   return (
     <>
       <Header />
-      <Home />
+       <Home />
       <About />
       <Skills />
       <Experience />
@@ -94,7 +94,7 @@ function App() {
       <Contact />
       <Footer />
       <Schroll />
-      <ThemeToggleButton theme={theme} toggleTheme={toggleTheme} />
+      <ThemeToggleButton theme={theme} toggleTheme={toggleTheme} /> 
     </>
   );
 }

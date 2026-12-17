@@ -6,7 +6,26 @@ import weatherImg from '../assets/images/weather-App.png'
 import cineworldImg from '../assets/images/Cine-world.png'
 import eletro from '../assets/images/Eletro.png'
 import forever from '../assets/images/Forever.png'
+import supportflowImg from '../assets/images/supportflowImg.png'
+import booksyncImg from '../assets/images/booksyncImg.png'
+
 export const example = [
+
+
+  {
+  title: 'SupportFlow',
+  tech: 'React.js, JavaScript, Tailwind CSS, Supabase, PostgreSQL',
+  image: supportflowImg,
+  github: 'https://github.com/SUJI-26/SupportFlow.git',
+  live: 'https://support-flow-navy.vercel.app/'
+},
+{
+  title: 'BookSync',
+  tech: 'React.js, Node.js, Express.js, MongoDB, Tailwind CSS, JWT',
+  image: booksyncImg,
+  github: 'https://github.com/SUJI-26/BookSync.git',
+  live: 'https://booksync-fkg7.onrender.com'
+},
 
     {
     title: 'Cine World',
